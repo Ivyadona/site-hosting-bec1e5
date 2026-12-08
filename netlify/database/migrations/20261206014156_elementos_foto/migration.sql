@@ -1,0 +1,1 @@
+ALTER TABLE "elementos" ADD COLUMN "foto" text DEFAULT '' NOT NULL;
